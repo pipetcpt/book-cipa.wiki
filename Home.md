@@ -9,7 +9,7 @@
 
 ### 사전 작업
 
-윈도우 환경에서는 최신버전의 R, Rtools, Rstudio, git 을 설치하는 것이 추천됩니다.
+최신 버전의 R, Rtools(윈도우 환경), Rstudio, git 을 설치하는 것이 추천됩니다.
 
 ### CiPA-test/hERG_fitting
 
