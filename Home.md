@@ -13,7 +13,9 @@
 
 ### CiPA-test/hERG_fitting
 
-1. TBD
+1. `Rscript generate_bootstrap_samples.R -d "bepridil" -n 2000`을 실행합니다. 
+    - data 디렉토리에 있는 파일을 알아서 찾아갑니다. 이 작업은 붓스트랩용 데이터 샘플링만 하는 단계이며 2000회 샘플링도 단시간에 끝나게 됩니다.
+2. `cd models`로 디렉토리 변경 후 `R CMD SHLIB hergmod.c`를 실행합니다. (한번만 해주면 됩니다.)
 
 ### CiPA-test/Hill_fitting
 
