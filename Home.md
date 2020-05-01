@@ -18,7 +18,9 @@
 
 ### FDA/CiPA/Hill_fitting
 
-1. TBD
+1. `Rscript IC50_mcmc.R -d beprildil -f data/test_bep.csv -n 2000`
+    - MCMC인데 2000주어도 3-4분 내 끝남. README file에 있는 Rscript 명령을 수정해야 돌아감. 
+    - 디렉토리 위치 `data` 넣어 주어야 함
 
 ### FDA/CiPA/AP_simulation
 
